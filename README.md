@@ -75,8 +75,7 @@ dt.predict([[0.5,0.8,9,260,6,0,1,2]])
 ```
 
 ## Output:
-![logistic regression using gradient descent](sam.png)
-<img width="1022" height="370" alt="image" src="https://github.com/user-attachments/assets/1d496aeb-d0c9-4a1c-8cc3-caed34a4a818" />
+<img width="867" height="417" alt="image" src="https://github.com/user-attachments/assets/68a9d5d7-a4ab-4ce5-b4f1-52644c8114df" />
 
 
 ## Result:
